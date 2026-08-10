@@ -1,3 +1,13 @@
+<img width="540" height="1170" alt="WhatsApp Image 2026-08-10 at 10 34 31 PM" src="https://github.com/user-attachments/assets/98c957d7-d396-4298-88cc-2cbf253cd730" />
+<img width="540" height="1170" alt="WhatsApp Image 2026-08-10 at 10 34 31 PM (1)" src="https://github.com/user-attachments/assets/9b3a84b8-e049-409d-b098-2aff5108a325" />
+<img width="540" height="1170" alt="WhatsApp Image 2026-08-10 at 10 34 31 PM (2)" src="https://github.com/user-attachments/assets/80a37321-6465-4218-8689-a2f017939820" />
+<img width="540" height="1170" alt="WhatsApp Image 2026-08-10 at 10 34 32 PM" src="https://github.com/user-attachments/assets/018ade6d-91d2-49f7-bcf1-49df6b015648" />
+<img width="540" height="1170" alt="WhatsApp Image 2026-08-10 at 10 34 32 PM (1)" src="https://github.com/user-attachments/assets/a4d5625f-4741-42d7-acb5-8c8a36975765" />
+<img width="540" height="1170" alt="WhatsApp Image 2026-08-10 at 10 34 32 PM (2)" src="https://github.com/user-attachments/assets/f6412d0f-a694-4973-b73b-769b7c9015cc" />
+
+
+https://github.com/user-attachments/assets/5b756072-2afd-4378-b3f9-1cf5dbbca136
+
 
 Study Assistant is a study and productivity app designed to help students organize their subjects, focus during study sessions, and track their progress.
 
