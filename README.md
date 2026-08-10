@@ -1,4 +1,3 @@
-I’m excited to share my latest Flutter project: Study Assistant.
 
 Study Assistant is a study and productivity app designed to help students organize their subjects, focus during study sessions, and track their progress.
 
