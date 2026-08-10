@@ -9,58 +9,155 @@
 https://github.com/user-attachments/assets/5b756072-2afd-4378-b3f9-1cf5dbbca136
 
 
-Study Assistant is a study and productivity app designed to help students organize their subjects, focus during study sessions, and track their progress.
+# 📚 Study Assistant
 
-Tech Stack & Key Concepts
+A Flutter-based study productivity app designed to help students organize their subjects, manage study sessions, and track their learning progress.
 
-Flutter & Dart
+## ✨ Features
 
-- Built the application using Flutter and Dart
-- Reusable and responsive UI components
-- Custom widgets and clean UI structure
+* 📖 **Subject Management**
 
-State Management
+  * Create, edit, and delete subjects.
+  * Add emojis and custom colors to subjects.
+  * Track progress for each subject.
 
-- BLoC / Cubit for managing application state
-- Separation of UI and business logic
-- Handling loading, success, and error states
+* ⏱️ **Pomodoro Timer**
 
-Architecture
+  * 25-minute focused study sessions.
+  * Short breaks between sessions.
+  * Start, pause, and reset the timer.
+  * Automatically save completed study sessions.
 
-- MVVM architecture
-- Repository Pattern
-- Separation of presentation, domain, and data responsibilities
-- Dependency Injection using GetIt
+* 📊 **Statistics**
 
-Local Storage
+  * Track total study time.
+  * View weekly study progress.
+  * Visualize daily study sessions using charts.
+  * Monitor your consistency throughout the week.
 
-- Hive for local data persistence
-- Storing subjects, Pomodoro sessions, and cached data
-- Offline-first approach to allow the app to work without an internet connection
+* 💾 **Offline-First**
 
-Firebase
+  * Study data is stored locally using Hive.
+  * Data can be synchronized with Firebase Firestore when an internet connection is available.
 
-- Firebase Authentication
-- Cloud Firestore for storing and synchronizing data
-- Real-time data updates
+* 🔐 **Authentication**
 
-Offline Data Synchronization
-One of the most challenging parts of the project was implementing synchronization between Hive and Firestore.
+  * User authentication using Firebase Authentication.
+  * Personal study data for each user.
 
-The app stores changes locally first and synchronizes them with Firestore when an internet connection becomes available, including adding, updating, and deleting data.
+* 🎨 **Clean & Simple UI**
 
-Pomodoro & Statistics
+  * Student-focused interface.
+  * Responsive Flutter UI.
+  * Light/Dark theme support.
 
-- Pomodoro study sessions and breaks
-- Tracking completed sessions
-- Calculating total study time
-- Weekly and daily study statistics
-- Visualizing study progress with charts
+## 🛠️ Tech Stack
 
-Working on this project helped me gain practical experience in Flutter beyond UI development, especially in architecture, state management, local databases, Firebase, offline-first applications, synchronization, and handling real-world edge cases.
+* **Flutter**
+* **Dart**
+* **Firebase Authentication**
+* **Cloud Firestore**
+* **Hive**
+* **Flutter BLoC / Cubit**
+* **GetIt**
+* **Dio**
+* **fl_chart**
 
-There are still more features and improvements I want to add, but I’m happy with how the project has evolved so far.
+## 🏗️ Architecture
 
-Built with Flutter and Dart.
+The project follows a clean and scalable architecture based on:
 
-#Flutter #Dart #FlutterDeveloper #Firebase #Firestore #Hive #BLoC #Cubit #MVVM #MobileDevelopment #SoftwareArchitecture #StudentDeveloper
+* MVVM
+* Repository Pattern
+* Service Locator
+* Offline-First Architecture
+* BLoC/Cubit for State Management
+
+## 📱 Main Screens
+
+* Home
+* Subjects
+* Pomodoro Timer
+* Statistics
+* Tips
+
+## 🔄 Offline Synchronization
+
+The application follows an offline-first approach.
+
+Study data is first stored locally using Hive, allowing the application to work without an internet connection.
+
+When an internet connection becomes available, pending changes are synchronized with Cloud Firestore.
+
+This makes the app more reliable when the user has an unstable or unavailable internet connection.
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have:
+
+* Flutter SDK
+* Dart SDK
+* Android Studio
+* Firebase project
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/study_assistant.git
+```
+
+Navigate to the project:
+
+```bash
+cd study_assistant
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## 📦 Build APK
+
+To generate a release APK:
+
+```bash
+flutter build apk --release
+```
+
+The APK will be generated inside:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+## 🎯 Future Improvements
+
+* Push notifications for study reminders.
+* More detailed statistics.
+* Subject-specific study analytics.
+* Customizable Pomodoro durations.
+* Study goals and achievements.
+* Cloud backup and improved synchronization.
+* More productivity features.
+
+## 👩‍💻 Author
+
+**Hoor Mahmoud**
+
+Computer Science Student | Flutter Developer
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
